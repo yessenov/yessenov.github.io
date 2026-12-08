@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>USJ tickets · 23 Dec</title>
+<style>
+:root{color-scheme:light dark;--bg:#faf7f2;--card:#fff;--ink:#1f1b16;--muted:#6f665b;--line:#e7dfd3;--accent:#c5381f;--accent-soft:#f6e2da;--green:#2f6b3a;--green-soft:#e2efe2;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#171411;--card:#221e1a;--ink:#efe8de;--muted:#a89d90;--line:#3a332c;--accent:#e4583d;--accent-soft:#3b221b;--green:#8cc79a;--green-soft:#1f3324}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.wrap{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent)}
+.back{font-size:14px;text-decoration:none}
+h1{font-size:24px;line-height:1.2;margin:14px 0 2px}
+.ru{color:var(--muted);font-size:.9em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+label{display:block;font-weight:600;margin-bottom:6px}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;font-size:18px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button,.btn{font:600 16px/1 var(--sans);padding:12px 16px;border-radius:8px;border:0;background:var(--accent);color:#fff;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.btn.ghost{background:var(--accent-soft);color:var(--accent)}
+button[disabled]{opacity:.6}
+.msg{min-height:1.5em;margin:8px 0 0;font-size:14px}
+.err{color:var(--accent)}
+.tk h2{font-size:18px;margin:0 0 2px}
+.tk .meta{color:var(--muted);font-size:14px;margin-bottom:12px}
+.tk .acts{display:flex;gap:8px;flex-wrap:wrap}
+.tk .acts .btn{flex:1}
+.ok{display:inline-block;font:700 11px/1 var(--sans);text-transform:uppercase;letter-spacing:.4px;padding:4px 6px;border-radius:5px;background:var(--green-soft);color:var(--green)}
+ul{padding-left:20px;margin:8px 0 0}
+li{margin:6px 0}
+noscript p{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="../">← Japan trip / Поездка в Японию</a>
+<h1>USJ tickets · Wed 23 Dec 2026</h1>
+<div class="ru">Билеты в USJ · ср, 23 декабря 2026</div>
+
+<noscript><p>This page needs JavaScript to unlock the tickets. / Чтобы открыть билеты, включите JavaScript.</p></noscript>
+
+<form class="card" id="lock" autocomplete="off">
+ <label for="pw">Password <span class="ru">/ Пароль</span></label>
+ <div class="row"><input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required><button id="go" type="submit">Unlock</button></div>
+ <p class="msg" id="msg" role="status" aria-live="polite"></p>
+</form>
+
+<section id="open" hidden>
+ <div id="list"></div>
+ <div class="card">
+  <h2 style="font-size:18px;margin:0 0 4px">Before you go <span class="ru">/ Перед поездкой</span></h2>
+  <ul>
+   <li><b>Print both tickets.</b> The gate does not accept a photo or screenshot of a ticket, or one that is cut or altered. Each person scans their own QR code; don't fold it.<br><span class="ru"><b>Распечатайте оба билета.</b> На входе не принимают фото или скриншот билета, а также обрезанный или изменённый билет. Каждый сканирует свой QR-код; не сгибайте его.</span></li>
+   <li>Valid only on Wed 23 Dec 2026. Two adult 1-Day Studio Passes, ¥9,900 each; no Express Pass.<br><span class="ru">Действуют только в среду, 23 декабря 2026. Два взрослых билета на 1 день по ¥9900; без Express Pass.</span></li>
+   <li>Bring ID; you may be asked for it at the gate.<br><span class="ru">Возьмите документ: на входе могут попросить.</span></li>
+   <li>Super Nintendo World: get an Area Timed Entry Ticket in the official USJ app once you are inside (sometimes not needed on the day).<br><span class="ru">Super Nintendo World: после входа возьмите билет на время (Area Timed Entry Ticket) в официальном приложении USJ (иногда в этот день он не нужен).</span></li>
+   <li>Non-refundable. No re-entry once you leave the park.<br><span class="ru">Возврата нет. Выйдя из парка, вернуться нельзя.</span></li>
+   <li>Questions about the tickets: <a href="mailto:booking@usjticketing.com">booking@usjticketing.com</a> (USJ Official Web Ticket Store).<br><span class="ru">Вопросы по билетам: booking@usjticketing.com.</span></li>
+  </ul>
+ </div>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var TICKETS=[
+ {file:"USJ-ticket-1.pdf",title:"Ticket 1 · Adult 1-Day Studio Pass",ru:"Билет 1 · взрослый, на 1 день"},
+ {file:"USJ-ticket-2.pdf",title:"Ticket 2 · Adult 1-Day Studio Pass",ru:"Билет 2 · взрослый, на 1 день"}
+];
+function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+function say(t,err){var m=$("msg");m.textContent=t;m.className="msg"+(err?" err":"");}
+if(!(window.crypto&&crypto.subtle)){say("This browser can't decrypt the tickets. Try Safari or Chrome. / Этот браузер не может открыть билеты — попробуйте Safari или Chrome.",true);$("go").disabled=true;return;}
+var metaP=fetch("meta.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("meta");return r.json();});
+$("lock").addEventListener("submit",async function(e){
+ e.preventDefault();
+ var pw=$("pw").value; if(!pw) return;
+ $("go").disabled=true; say("Unlocking… / Открываю…");
+ try{
+  var meta=await metaP;
+  var base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+  var key=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:b64(meta.salt),iterations:meta.iter},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  var blobs=[];
+  for(var i=0;i<meta.files.length;i++){
+   var f=meta.files[i];
+   var r=await fetch(f.src,{cache:"no-store"}); if(!r.ok) throw new Error("fetch");
+   var ct=await r.arrayBuffer(), pt;
+   try{ pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(f.iv)},key,ct); }
+   catch(x){ var w=new Error("pw"); w.pw=true; throw w; }
+   blobs.push(new Blob([pt],{type:"application/pdf"}));
+  }
+  var h="";
+  blobs.forEach(function(bl,i){
+   var u=URL.createObjectURL(bl), t=TICKETS[i]||{file:"USJ-ticket-"+(i+1)+".pdf",title:"Ticket "+(i+1),ru:"Билет "+(i+1)};
+   h+='<div class="card tk"><h2>'+t.title+'</h2><div class="meta">'+t.ru+' · <span class="ok">23 Dec</span></div>'+
+      '<div class="acts"><a class="btn" href="'+u+'" target="_blank" rel="noopener">Open PDF / Открыть</a>'+
+      '<a class="btn ghost" href="'+u+'" download="'+t.file+'">Download / Скачать</a></div></div>';
+  });
+  $("list").innerHTML=h; $("lock").hidden=true; $("open").hidden=false; $("pw").value="";
+ }catch(err){
+  $("go").disabled=false;
+  if(err&&err.pw){ say("Wrong password. / Неверный пароль.",true); $("pw").select(); }
+  else say("Couldn't load the tickets. Check your connection and try again. / Не удалось загрузить билеты — проверьте интернет и попробуйте ещё раз.",true);
+ }
+});
+})();
+</script>
+</body>
+</html>

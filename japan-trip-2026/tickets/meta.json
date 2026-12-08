@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "kdf": "PBKDF2-SHA256",
+ "iter": 600000,
+ "salt": "2+FapKnQolWFenmgCwywhg==",
+ "files": [
+  {
+   "src": "t1.bin",
+   "iv": "InEf3ci3V8Umg94i",
+   "bytes": 964055
+  },
+  {
+   "src": "t2.bin",
+   "iv": "/fhBKBFsWOVo3LGU",
+   "bytes": 964015
+  }
+ ]
+}
