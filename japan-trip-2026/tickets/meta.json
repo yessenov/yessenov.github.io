@@ -7,12 +7,26 @@
   {
    "src": "t1.bin",
    "iv": "InEf3ci3V8Umg94i",
-   "bytes": 964055
+   "bytes": 964055,
+   "type": "application/pdf"
   },
   {
    "src": "t2.bin",
    "iv": "/fhBKBFsWOVo3LGU",
-   "bytes": 964015
+   "bytes": 964015,
+   "type": "application/pdf"
+  },
+  {
+   "src": "t3.bin",
+   "iv": "00qX+ZUiqTmvtDLL",
+   "bytes": 24075,
+   "type": "image/png"
+  },
+  {
+   "src": "t4.bin",
+   "iv": "BuX/l6mQT+F2dEXQ",
+   "bytes": 23901,
+   "type": "image/png"
   }
  ]
 }
